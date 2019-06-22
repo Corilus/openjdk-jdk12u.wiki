@@ -1,4 +1,3 @@
-# Overview
 This fork was created to backport critical fixes from the openjdk 13 mainline development to the 12.x release line while in production use by Corilus.
 
 ## Branches
