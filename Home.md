@@ -45,7 +45,9 @@ cd /cygdrive/c/openjdk
 ```
 
 Clone the build scripts
-```
+```bash
+# Make sure autocrlf is off
+git config --global core.autocrlf true
 git clone https://github.com/AdoptOpenJDK/openjdk-build.git
 cd openjdk-build
 ```
@@ -53,7 +55,7 @@ cd openjdk-build
 Extract the bootstrap jdk to C:\openjdk\jdk-12.0.1.
 
 Launch a build in the cygwin terminal
-```
+```bash
 ./makejdk-any-platform.sh --no-adopt-patches --repository https://github.com/Corilus/openjdk-jdk12u --jdk-boot-dir /cygdrive/c/openjdk/jdk-12.0.1/
 ```
 
