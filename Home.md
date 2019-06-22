@@ -1,4 +1,6 @@
-This fork was created to backport critical fixes from the openjdk 13 mainline development to the 12.x release line while in production use by Corilus.
+This fork was created to backport critical fixes from the openjdk 13 mainline development to the 12.x release line while in production use by Corilus. All this work is open-sourced.
+
+Many thanks to the AdoptOpenJDK community for providing build scripts that are used in the procedure below.
 
 ## Branches
 There are two branches:
